@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --font-display: "Montserrat", sans-serif;
+  
+  --color-primary: #0A2A43;
+  --color-primary-light: #123C5E;
+  --color-secondary: #5B6B7A;
+  --color-accent: #C9A24A;
+  --color-accent-light: #D9B862;
+  --color-bg-base: #F7F9FC;
+}
+
+/* Custom styles for professional scrollbar and subtle grid overlays */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F7F9FC;
+}
+::-webkit-scrollbar-thumb {
+  background: #5B6B7A;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0A2A43;
+}
+
+.blueprint-grid {
+  background-image: linear-gradient(rgba(10, 42, 67, 0.04) 1px, transparent 1px),
+                    linear-gradient(90deg, rgba(10, 42, 67, 0.04) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.blueprint-grid-accent {
+  background-image: linear-gradient(rgba(201, 162, 74, 0.06) 1px, transparent 1px),
+                    linear-gradient(90deg, rgba(201, 162, 74, 0.06) 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
